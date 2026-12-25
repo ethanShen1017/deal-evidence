@@ -1,0 +1,141 @@
+{
+  "start": "2032-01-01",
+  "end": "2032-12-31",
+  "candidates": [
+    {
+      "id": "case-A",
+      "scope": "core",
+      "lab": "Lab A",
+      "startup": "Company A",
+      "is_ai_startup": true,
+      "date": "2032-03-12",
+      "kind": "investment",
+      "stage": "announced",
+      "activity": "Model evaluation tools",
+      "business_model": "Usage fees",
+      "hypotheses": [
+        "The lab may want easier testing across model versions."
+      ],
+      "sources": [
+        {
+          "ref": "document-A",
+          "publisher": "participating_investor",
+          "direct": true,
+          "accessible": true,
+          "names_parties": true,
+          "kind": "investment",
+          "stage": "announced",
+          "published": "2032-03-12"
+        }
+      ]
+    },
+    {
+      "id": "case-B",
+      "scope": "core",
+      "lab": "Lab A",
+      "startup": "Company B",
+      "is_ai_startup": true,
+      "date": "2032-05-20",
+      "kind": "partnership",
+      "stage": "agreed",
+      "activity": "Speech labeling software",
+      "business_model": "Undisclosed",
+      "hypotheses": [
+        "A partner could reduce the cost of gathering rare speech samples."
+      ],
+      "sources": [
+        {
+          "ref": "document-B",
+          "publisher": "news",
+          "direct": true,
+          "accessible": true,
+          "names_parties": true,
+          "kind": "partnership",
+          "stage": "agreed",
+          "published": "2032-05-20"
+        }
+      ]
+    },
+    {
+      "id": "case-C",
+      "scope": "core",
+      "lab": "Lab A",
+      "startup": "Company C",
+      "is_ai_startup": true,
+      "date": "2032-08-08",
+      "kind": "acquisition",
+      "stage": "closed",
+      "activity": "Dataset version control",
+      "business_model": "Team licenses",
+      "hypotheses": [
+        "The buyer could integrate revision history into its tools."
+      ],
+      "sources": [
+        {
+          "ref": "document-C",
+          "publisher": "startup",
+          "direct": true,
+          "accessible": true,
+          "names_parties": true,
+          "kind": "acquisition",
+          "stage": "agreed",
+          "published": "2032-08-08"
+        }
+      ]
+    },
+    {
+      "id": "case-D",
+      "scope": "stretch",
+      "lab": "Lab B",
+      "startup": "Company D",
+      "is_ai_startup": true,
+      "date": "2032-09",
+      "kind": "team_move",
+      "stage": "announced",
+      "activity": "On-device inference tools",
+      "business_model": "Undisclosed",
+      "hypotheses": [
+        "The incoming team may help with memory constraints."
+      ],
+      "sources": [
+        {
+          "ref": "document-D",
+          "publisher": "lab",
+          "direct": true,
+          "accessible": true,
+          "names_parties": true,
+          "kind": "team_move",
+          "stage": "announced",
+          "published": "2032-09"
+        }
+      ]
+    },
+    {
+      "id": "case-E",
+      "scope": "stretch",
+      "lab": "Lab B",
+      "startup": "Company E",
+      "is_ai_startup": false,
+      "date": "2032-11-03",
+      "kind": "partnership",
+      "stage": "announced",
+      "activity": "Large-scale compute supply",
+      "business_model": "Long-term contracts",
+      "hypotheses": [
+        "The two platforms might want predictable capacity."
+      ],
+      "sources": [
+        {
+          "ref": "document-E",
+          "publisher": "lab",
+          "direct": true,
+          "accessible": true,
+          "names_parties": true,
+          "kind": "partnership",
+          "stage": "announced",
+          "published": "2032-11-03"
+        }
+      ]
+    }
+  ]
+}
